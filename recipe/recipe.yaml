@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 2.0.1
+  version: "2.1.0"
 
 package:
   name: livekit-api
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/l/livekit-api/livekit_api-${{ version }}.tar.gz
-    sha256: 7c6fba7f3a145c8f81481b43246c2d74110b7f3573d73288666935354d9b8427
+    sha256: ffdd179a66bd8d600a8095c90c83d40770f5181ae9c6b5ac9035bcbeb1342cf0
   - url: https://raw.githubusercontent.com/livekit/python-sdks/refs/tags/api-v${{ version }}/LICENSE
     sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     file_name: LICENSE
